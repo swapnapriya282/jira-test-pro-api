@@ -1,0 +1,13 @@
+http:
+  listener:
+    host: "0.0.0.0"
+    port: "8081"
+    path: "/api/*"
+    protocol: "https"
+request:
+  host: "jira-test-sys-api-sl2ihj.5sc6y6-4.usa-e2.cloudhub.io"
+  port: "443"
+  path: "/api/data"
+  getdataidpath: "/api/data/{id}"
+  postdatapath: "/api/issue"
+  getissueidpath: "/api/issue/{id}"

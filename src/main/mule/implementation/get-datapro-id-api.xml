@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:os="http://www.mulesoft.org/schema/mule/os" xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core"
+	xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd
+http://www.mulesoft.org/schema/mule/os http://www.mulesoft.org/schema/mule/os/current/mule-os.xsd">
+	<sub-flow name="get-datapro-id-apiSub_Flow" doc:id="90af5273-2950-4c90-ab30-8b22b0ca983d" >
+		<http:request method="GET" doc:name="get-datapro-id-req" doc:id="8c56b801-1f4b-416d-a24c-13f5d59d86ec" config-ref="HTTP_Request_configuration" path="${request.getdataidpath}">
+			<http:headers ><![CDATA[#[output application/java
+---
+{
+	Authorization : "Basic dmFyc2hhLm5hcmxhQHByb3dlc3Nzb2Z0LmNvbTpBVEFUVDN4RmZHRjBsV0lLVVJoN1NhcFVXdE1xa1p3WnpKYTZ1bG1pTEpmODlUSmszaUdkYzVJakdCNVlCN0pCTnVrRm15VWlOYTZLb3BZdXk0ZU43Q04yRV9oVEJwVmNQNHEtN21XMGtfWnBCV0MzYUpUMjNRRDNfajl0M0ZpMVoxaDZ3bWpjR05ZUnhsbWhscWhucTZfZUJzdHRlV1BmWk9XVHVkLUtvWEJsblowcVR0VmxHam89MDJGOUIyOUY="
+}]]]></http:headers>
+			<http:uri-params ><![CDATA[#[output application/java
+---
+{
+	"id" : vars.id
+}]]]></http:uri-params>
+		</http:request>
+		<ee:transform doc:name="response" doc:id="d34fc314-712c-4f5d-b96f-beef886abaf2" >
+			<ee:message >
+				<ee:set-payload resource="dwl/get-datapro-id.dwl" />
+			</ee:message>
+		</ee:transform>
+	</sub-flow>
+</mule>

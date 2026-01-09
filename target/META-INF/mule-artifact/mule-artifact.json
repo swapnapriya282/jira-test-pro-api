@@ -1,0 +1,46 @@
+{
+  "configs": [
+    "implementation/put-issuepro-id-api.xml",
+    "implementation/get-datapro-api.xml",
+    "implementation/get-issuepro-id-api.xml",
+    "common/global-config-file.xml",
+    "implementation/post-datapro-api.xml",
+    "implementation/get-datapro-id-api.xml",
+    "jira-pro-test.xml"
+  ],
+  "secureProperties": [],
+  "supportedJavaVersions": [],
+  "redeploymentEnabled": true,
+  "name": "com.mycompany:jira-test-pro-api:1.0.0-SNAPSHOT",
+  "minMuleVersion": "4.8.0",
+  "requiredProduct": "MULE_EE",
+  "classLoaderModelLoaderDescriptor": {
+    "id": "mule",
+    "attributes": {
+      "exportedPackages": [],
+      "exportedResources": [
+        "log4j2.xml",
+        "config/jira-prod-config.yaml",
+        "config/jira-test-config.yaml",
+        "config/jira-uat-config.yaml",
+        "config/jira-dev-config.yaml",
+        "application-types.xml",
+        "common/global-config-file.xml",
+        "dwl/post-datapro.dwl",
+        "dwl/get-issuepro-id.dwl",
+        "dwl/get-datapro-id.dwl",
+        "dwl/get-datapro.dwl",
+        "implementation/get-datapro-id-api.xml",
+        "implementation/put-issuepro-id-api.xml",
+        "implementation/get-datapro-api.xml",
+        "implementation/get-issuepro-id-api.xml",
+        "implementation/post-datapro-api.xml",
+        "jira-pro-test.xml"
+      ]
+    }
+  },
+  "bundleDescriptorLoader": {
+    "id": "mule",
+    "attributes": {}
+  }
+}
